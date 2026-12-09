@@ -1,0 +1,17 @@
+# Treasure hunt definition, read by the oracle node.
+# Marker IDs (DICT_ARUCO_ORIGINAL) match the box models: aruco_box_N shows ID N.
+oracle:
+  ros__parameters:
+    marker_ids: [1, 2, 3, 4]
+    # for each marker, in the same order as marker_ids
+    locations: ["A", "B", "C", "D"]
+    descriptions:
+      - "There is a clue in C."
+      - "Here is the key!"
+      - "The treasure is in D, but you need the key: it is in B."
+      - "Here is the treasure! You can open it only if you have the key."
+    clue_locations: ["C", "", "", ""]     # comma-separated if more than one, e.g. "B,C"
+    key_locations: ["", "", "B", ""]
+    treasure_locations: ["", "", "D", ""]
+    key_here: [false, true, false, false]
+    treasure_here: [false, false, false, true]

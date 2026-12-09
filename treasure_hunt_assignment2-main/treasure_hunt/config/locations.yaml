@@ -1,0 +1,7 @@
+# Locations of the treasure hunt (map frame = Gazebo world frame, robot spawned in "start").
+# From each waypoint the marker of that location is visible after a rotation in place.
+start: {x: 0.0,  y: -2.0}
+a:     {x: -6.0, y: -6.0}   # aruco_box_1 (ID 1), south-west corner
+b:     {x: 6.0,  y: 6.0}    # aruco_box_2 (ID 2), north-east corner
+c:     {x: 6.0,  y: -6.0}   # aruco_box_3 (ID 3), south-east corner
+d:     {x: -6.0, y: 6.0}    # aruco_box_4 (ID 4), north-west corner

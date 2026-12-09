@@ -1,0 +1,12 @@
+# Request: the ID of the ArUco marker the robot has reached
+int32 marker_id
+---
+# Response
+bool valid                  # false if the ID is not part of the treasure hunt
+string location             # location where this marker is placed (A, B, C, D)
+string description          # human-readable text of the clue
+string[] clue_locations     # locations where further clues can be found
+string key_location         # location of the key ("" if not revealed)
+string treasure_location    # location of the treasure ("" if not revealed)
+bool key_here               # the key is at this marker
+bool treasure_here          # the treasure is at this marker
