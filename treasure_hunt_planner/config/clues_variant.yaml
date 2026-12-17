@@ -1,0 +1,22 @@
+# A different hunt, to check that nothing is hard-coded (same format as treasure_hunt/config/clues.yaml).
+#   A: two further clues, in B and D
+#   B: tells where the treasure is (C), not where the key is
+#   D: the key is here (only key_here, no clue gives key_location)
+#   C: the treasure is here
+# Run with:
+#   ros2 launch treasure_hunt_planner treasure_hunt.launch.py \
+#     clues_file:=$(ros2 pkg prefix treasure_hunt_planner)/share/treasure_hunt_planner/config/clues_variant.yaml
+oracle:
+  ros__parameters:
+    marker_ids: [1, 2, 3, 4]
+    locations: ["A", "B", "C", "D"]
+    descriptions:
+      - "Two more clues: one in B and one in D."
+      - "The treasure is hidden in C."
+      - "Here is the treasure! You can open it only if you have the key."
+      - "Here is the key!"
+    clue_locations: ["B,D", "", "", ""]
+    key_locations: ["", "", "", ""]
+    treasure_locations: ["", "C", "", ""]
+    key_here: [false, false, false, true]
+    treasure_here: [false, false, true, false]
