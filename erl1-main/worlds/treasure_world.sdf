@@ -3,6 +3,8 @@
      Same layout as exprob_assignment2/simple_world.sdf, with the aruco_box_N models of erl1
      (aruco_box_N shows ArUco ID N, dictionary DICT_ARUCO_ORIGINAL):
        A = aruco_box_1 (SW)   B = aruco_box_2 (NE)   C = aruco_box_3 (SE)   D = aruco_box_4 (NW)
+     The marker is on the local -X face of the box: each box is rotated (yaw = atan2(y, x)) so that
+     its marker faces the centre of the arena (0, 0), towards the waypoint of its location.
      The models must be in a folder listed in GZ_SIM_RESOURCE_PATH.
      NOTE: inner_wall_1 is centred in the origin: spawn the robot e.g. in (0, -2). -->
 <sdf version='1.10'>
@@ -184,7 +186,7 @@
 
     <!-- location D: marker ID 4 -->
     <model name='aruco_box_4'>
-      <pose>-8.13393 8.96476 0.25 0 0 -0.70923</pose>
+      <pose>-8.13393 8.96476 0.25 0 0 2.30764</pose>
       <link name='link'>
         <collision name='collision'>
           <geometry><box><size>0.5 0.5 0.5</size></box></geometry>
@@ -202,7 +204,7 @@
 
     <!-- location B: marker ID 2 -->
     <model name='aruco_box_2'>
-      <pose>8.2066 9.01096 0.25 0 0 -0.70923</pose>
+      <pose>8.2066 9.01096 0.25 0 0 0.83208</pose>
       <link name='link'>
         <collision name='collision'>
           <geometry><box><size>0.5 0.5 0.5</size></box></geometry>
@@ -220,7 +222,7 @@
 
     <!-- location C: marker ID 3 -->
     <model name='aruco_box_3'>
-      <pose>8.59999 -8.8995 0.25 0 0 -0.70923</pose>
+      <pose>8.59999 -8.8995 0.25 0 0 -0.80251</pose>
       <link name='link'>
         <collision name='collision'>
           <geometry><box><size>0.5 0.5 0.5</size></box></geometry>
@@ -238,7 +240,7 @@
 
     <!-- location A: marker ID 1 -->
     <model name='aruco_box_1'>
-      <pose>-8.04121 -8.85077 0.25 0 0 -0.70923</pose>
+      <pose>-8.04121 -8.85077 0.25 0 0 -2.30831</pose>
       <link name='link'>
         <collision name='collision'>
           <geometry><box><size>0.5 0.5 0.5</size></box></geometry>
